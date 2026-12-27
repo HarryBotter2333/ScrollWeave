@@ -1,0 +1,8 @@
+{
+ "manifest_version":3,"name":"ScrollWeave · 反馈收件箱","version":"0.1.0",
+ "description":"按需从指定作品页面收集已加载的评论，定时同步 ScrollWeave 公开 Issues，数据留在本机。",
+ "permissions":["storage","alarms","scripting","activeTab"],
+ "host_permissions":["https://api.github.com/*"],
+ "background":{"service_worker":"worker.js"},
+ "action":{"default_popup":"panel.html","default_title":"反馈收件箱"}
+}

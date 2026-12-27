@@ -1,0 +1,8 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><title>反馈收件箱</title>
+<style>body{width:420px;margin:20px;background:#f3f7f8;color:#122f39;font:14px/1.55 "Microsoft YaHei UI",sans-serif}h2{margin:0}button,select{background:white;color:#064c41;border:1px solid #b7cdca;padding:8px;border-radius:5px;margin:3px;cursor:pointer}#go{color:white;background:#006957}article{padding:12px;background:white;border-bottom:1px solid #dce6ea;overflow-wrap:anywhere;white-space:pre-line}a{color:#006957}#items{max-height:282px;overflow:auto}p{margin:7px 0}#note{color:#955214}#clear{color:#952834}</style>
+<h2>ScrollWeave · 反馈收件箱</h2>
+<p>仅在你指定的作品页收集已加载评论。刷新或关闭即停止。GitHub 每 30 分钟同步一次。</p>
+<button id="go">收集本页</button><button id="stop">停止本页</button><button id="sync">同步 GitHub</button><button id="csv">导出 CSV</button>
+<p id="note"></p><div id="status"></div>
+<select id="filter"><option>全部</option><option>GitHub</option><option>B站</option><option>抖音</option><option>小红书</option><option>快手</option></select><span id="count"></span>
+<div id="items"></div><button id="clear">清空本地记录</button><script src="panel.js"></script></html>
